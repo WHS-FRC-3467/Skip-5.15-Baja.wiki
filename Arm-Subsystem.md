@@ -12,7 +12,7 @@ Placeholder for Arm subsystem
 2. Hold the arm completely horizontally, using a torque current request slowly increase current until the Arm can maintain its position at horizontal without any support. 
 3. XXX
 
-## **If the arm encoder reads a weird position**
+## **If wrong encoder offset gets applied**
 While working on the robot at one point, the reported position of the encoder read very differently after deploying new code. Upon further inspection through Phoenix Tuner, running the self-test revealed that the reported Position =/= Absolute Position. I'm not certain why these numbers are different or how to properly sync them but here is how it got fixed. 
 1. Update the CANcoder with the latest software in Phoenix Tuner. 
 2. Refresh the self-test and check if the position and absolute position are the same.
